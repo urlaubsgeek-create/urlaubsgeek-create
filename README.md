@@ -1,16 +1,33 @@
-## Hi there 👋
+# Philipp Hauschke
 
-<!--
-**urlaubsgeek-create/urlaubsgeek-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer based in Germany. I work with Python, TypeScript/Node.js and Solidity, and I care about small, well-tested changes that are easy to review.
 
-Here are some ideas to get you started:
+## Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Python** — tooling, automation and data processing
+- **TypeScript / Node.js** — services, CLIs and developer tooling
+- **Web3 / Solidity** — smart contracts, testing with Foundry, careful review of on-chain code
+- **Automation** — reliable pipelines with clear checks before anything is published
+
+## How I contribute
+
+- Focused bug fixes and documentation improvements, with tests run locally before a pull request is opened
+- Minimal diffs that follow each project's contribution guidelines
+- Clear pull request descriptions: what changed, why, and how it was tested
+
+## Contact
+
+- Website: [7ys.net](https://7ys.net)
+
+
+
+
+
+
+
+
+
+
+
+
+
